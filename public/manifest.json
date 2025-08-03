@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "JobFinder Nearby",
+  "version": "1.0",
+  "description": "Find recent job openings in your area.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "vite.svg"
+  },
+  "permissions": ["geolocation", "storage","https://jsearch.p.rapidapi.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
